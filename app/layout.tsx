@@ -69,6 +69,24 @@ export default function RootLayout({
             Host-gated: only renders on the registered domain (aibizconnect.app); a harmless no-op
             on any other host. Equivalent to the <script async> snippet. */}
         <Script src="https://oc.aibizconnect.ca/api/occasions-widget/embed?k=ocw_bfa5f769bfad485fab6d" strategy="afterInteractive" />
+        {/* Google Analytics 4 for the aibizconnect.app marketing site only (property "aibizconnect.app",
+            stream G-B54KT4L995). Host-gated to the exact apex/www so tenant sites on *.aibizconnect.app
+            and customer custom domains never report into AI Biz Connect's own property. */}
+        <Script id="ga4-aibizconnect-app" strategy="afterInteractive">{`
+          (function(){
+            var h = location.hostname;
+            if (h !== 'aibizconnect.app' && h !== 'www.aibizconnect.app') return;
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-B54KT4L995';
+            document.head.appendChild(s);
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){ window.dataLayer.push(arguments); }
+            window.gtag = gtag;
+            gtag('js', new Date());
+            gtag('config', 'G-B54KT4L995');
+          })();
+        `}</Script>
       </body>
     </html>
   );
