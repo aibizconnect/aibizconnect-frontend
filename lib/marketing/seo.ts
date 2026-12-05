@@ -4,8 +4,8 @@
  * our own JSON-LD here. GEO (AI-visibility) lives or dies on structured data — this is the #1 fix
  * from the SEO+GEO report (GEO 49 → "structured data missing").
  *
- * Truthful by design: Organization + WebSite + SoftwareApplication + the real on-page testimonials
- * as Review nodes + AggregateOffer from the published pricing. No fabricated star ratings.
+ * Truthful by design: Organization + WebSite + SoftwareApplication +
+ * AggregateOffer from the published pricing. No fabricated star ratings.
  */
 export const SITE_URL = "https://aibizconnect.app";
 const abs = (p: string) => (p.startsWith("http") ? p : `${SITE_URL}${p}`);
@@ -18,14 +18,7 @@ export const SITE_UPDATED_LABEL = "June 2026";
 const ORG_DESC =
   "AIBizConnect OS is the AI Business OS for small business — one platform that builds your website, fills your CRM, books your calendar, and markets for you, with a 24/7 AI concierge that answers, qualifies, and books for you.";
 
-/** Real on-page testimonials, marked up as Review nodes (no invented numeric ratings). */
-export const REVIEWS = [
-  { author: "Marcus Reyes", body: "I replaced my website host, CRM, and email tool with AIBizConnect — and my AI books showings while I sleep." },
-  { author: "Dana Whitfield", body: "Setup took an afternoon. The concierge qualifies leads better than the VA I was paying $2k a month for." },
-  { author: "Priya Anand", body: "We run six client brands from one login. White-label sub-accounts are a game changer for our agency." },
-];
-
-/** Site-wide @graph: Organization + WebSite + SoftwareApplication (with offers + reviews). */
+/** Site-wide @graph: Organization + WebSite + SoftwareApplication (with offers). */
 export function siteGraph() {
   return {
     "@context": "https://schema.org",
@@ -87,12 +80,6 @@ export function siteGraph() {
           offerCount: "5",
           url: `${SITE_URL}/pricing`,
         },
-        review: REVIEWS.map((r) => ({
-          "@type": "Review",
-          author: { "@type": "Person", name: r.author },
-          reviewBody: r.body,
-          itemReviewed: { "@id": `${SITE_URL}#software` },
-        })),
       },
     ],
   };

@@ -15,7 +15,7 @@ const FEATURE_DESC: Record<string, string> = {
 };
 
 export const MARKETING_PAGES: MarketingPage[] = [
-  { group: "Main", route: "/", title: "Home", desc: "Hero, dashboard mock, AI concierge, industries, modules, testimonials, pricing, FAQ, CTA." },
+  { group: "Main", route: "/", title: "Home", desc: "Hero, dashboard mock, AI concierge, industries, modules, pricing, FAQ, CTA." },
   { group: "Main", route: "/product", title: "Platform", desc: "Product overview — tour, modules, concierge, automations, built-in, how-it-works." },
   { group: "Main", route: "/pricing", title: "Pricing", desc: "5 tiers, billing toggle, compare table, power-ups, FAQ." },
 

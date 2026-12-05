@@ -26,7 +26,6 @@ export const INDUSTRIES: Record<string, IndustryData> = {
     concierge: { name: "Listing Concierge", sub: "412 Eastside Ave", status: "Online", msgs: [{ from: "bot", t: "Hi! Interested in 412 Eastside Ave? I can book you a private showing this week. 🏡" }, { from: "user", t: "Yes — does Friday work?" }, { from: "bot", t: "Friday 10:00 AM is open. You're booked — added to Marcus's calendar and saved in the CRM. ✅" }], confirm: "Showing booked · added to CRM" },
     stepsTitle: "From sign-up to first booked showing",
     steps: [{ n: "1", title: "Connect your market", body: "Add your MLS/IDX and brand — AI builds your listings site and CRM in minutes." }, { n: "2", title: "AI works your leads", body: "Every buyer and seller is captured, qualified, and nurtured automatically." }, { n: "3", title: "Show up to booked tours", body: "Walk into a full calendar while follow-ups run themselves in the background." }],
-    testimonial: { quote: "I replaced my website, CRM, and email tool with AIBizConnect — and my AI books showings while I sleep. I closed three extra deals last quarter just from leads it caught at night.", initials: "MR", name: "Marcus Reyes", role: "Realtor · Austin, TX" },
     cta: { heading: "Build your real estate business on AIBizConnect OS", sub: "Launch an IDX-ready site and let your AI work every lead. Live the same day." },
   },
 
@@ -50,7 +49,6 @@ export const INDUSTRIES: Record<string, IndustryData> = {
     concierge: { name: "Loan Concierge", sub: "Conventional 30-yr", status: "Qualifying", msgs: [{ from: "bot", t: "Hi! Shopping a rate? I can pre-qualify you in 2 minutes and book a call." }, { from: "user", t: "Yes — purchase, around $420k." }, { from: "bot", t: "Great — you look pre-qualified. Thursday 2pm is open; I've booked it and saved you in the CRM. ✅" }], confirm: "Borrower pre-qualified · call booked" },
     stepsTitle: "From sign-up to your first funded lead",
     steps: [{ n: "1", title: "Connect your products", body: "Add your loan products and brand — AI builds your funnels and CRM." }, { n: "2", title: "AI works your borrowers", body: "Every applicant is captured, pre-qualified, and nurtured automatically." }, { n: "3", title: "Fund more loans", body: "Walk into booked calls while milestone follow-ups run themselves." }],
-    testimonial: { quote: "The concierge pre-qualifies rate-shoppers overnight and books my calls. I funded two extra loans last month from leads I'd have missed.", initials: "DW", name: "Dana Whitfield", role: "Loan Officer · Tampa" },
     cta: { heading: "Build your mortgage business on AIBizConnect OS", sub: "Launch application funnels and let your AI qualify every borrower. Live the same day." },
   },
 
@@ -74,7 +72,6 @@ export const INDUSTRIES: Record<string, IndustryData> = {
     concierge: { name: "Quote Concierge", sub: "Auto + Home", status: "Quoting", msgs: [{ from: "bot", t: "Hi! Looking for a quote on a renewal? I can pull options in 2 minutes." }, { from: "user", t: "Yes — auto + home bundle." }, { from: "bot", t: "Perfect. Friday 10am works for a 15-min review — I've booked it and saved you in the CRM. ✅" }], confirm: "Lead captured · review booked" },
     stepsTitle: "From sign-up to your first bound policy",
     steps: [{ n: "1", title: "Connect your lines", body: "Add your products and brand — AI builds your quote funnels and CRM." }, { n: "2", title: "AI works your quotes", body: "Every prospect is captured, quoted, and nurtured automatically." }, { n: "3", title: "Win more renewals", body: "Walk into booked reviews while renewal follow-ups run themselves." }],
-    testimonial: { quote: "Setup took an afternoon. The concierge qualifies leads better than the VA I was paying $2k a month for.", initials: "DW", name: "Dana Whitfield", role: "Insurance Agent · Tampa" },
     cta: { heading: "Build your insurance business on AIBizConnect OS", sub: "Launch quote funnels and let your AI win every renewal. Live the same day." },
   },
 
@@ -98,7 +95,6 @@ export const INDUSTRIES: Record<string, IndustryData> = {
     concierge: { name: "Intake Concierge", sub: "Family law", status: "Screening", msgs: [{ from: "bot", t: "Hi! I can start your intake and book a consult. What's the matter about?" }, { from: "user", t: "Family law — a custody question." }, { from: "bot", t: "Thanks — conflict check is clear. Thursday 2pm is open; I've booked it and saved your intake. ✅" }], confirm: "Intake captured · consult booked" },
     stepsTitle: "From sign-up to your first booked consult",
     steps: [{ n: "1", title: "Connect your practice", body: "Add your practice areas and brand — AI builds your intake and CRM." }, { n: "2", title: "AI works your intakes", body: "Every matter is captured, screened, and nurtured automatically." }, { n: "3", title: "Sign more clients", body: "Walk into booked consults while retainer follow-ups run themselves." }],
-    testimonial: { quote: "Intake used to leak after hours. Now every matter is screened and booked by morning — we sign more clients with less chasing.", initials: "PA", name: "Priya Anand", role: "Managing Partner" },
     cta: { heading: "Build your firm on AIBizConnect OS", sub: "Launch intake funnels and let your AI screen every matter. Live the same day." },
   },
 
@@ -122,7 +118,6 @@ export const INDUSTRIES: Record<string, IndustryData> = {
     concierge: { name: "Coaching Concierge", sub: "1:1 Coaching", status: "Qualifying", msgs: [{ from: "bot", t: "Hi! Curious about coaching? I can find your fit and book a free discovery call." }, { from: "user", t: "Yes — I want to scale my business." }, { from: "bot", t: "Love it. Friday 10am is open; you're booked and I've saved your intake. ✅" }], confirm: "Lead qualified · call booked" },
     stepsTitle: "From sign-up to a full calendar",
     steps: [{ n: "1", title: "Connect your programs", body: "Add your offers and brand — AI builds your booking funnels and CRM." }, { n: "2", title: "AI works your leads", body: "Every lead is captured, qualified, and nurtured automatically." }, { n: "3", title: "Coach more clients", body: "Walk into booked calls while accountability follow-ups run themselves." }],
-    testimonial: { quote: "The assistant follows up with every lead overnight. My calendar fills itself now — I just show up and coach.", initials: "PA", name: "Priya Anand", role: "Business Coach" },
     cta: { heading: "Build your coaching business on AIBizConnect OS", sub: "Launch booking funnels and let your AI fill your calendar. Live the same day." },
   },
 
@@ -146,7 +141,6 @@ export const INDUSTRIES: Record<string, IndustryData> = {
     concierge: { name: "Agency Concierge", sub: "Northbeam · 6 brands", status: "Online", msgs: [{ from: "bot", t: "New lead for Eastside Realty — qualified and routed to their pipeline." }, { from: "user", t: "Great — book the showing." }, { from: "bot", t: "Done. Booked Friday 10am in Eastside's calendar and logged it in their CRM. ✅" }], confirm: "Lead routed · booked in client brand" },
     stepsTitle: "From sign-up to your first client brand",
     steps: [{ n: "1", title: "Spin up a brand", body: "Create a white-label sub-account with the client's brand and domain." }, { n: "2", title: "AI works their leads", body: "Each client's leads are captured, qualified, and nurtured automatically." }, { n: "3", title: "Scale your book", body: "Add brands in minutes and report across all of them from one login." }],
-    testimonial: { quote: "We run six client brands from one login. White-label sub-accounts are a game changer for our agency.", initials: "PA", name: "Priya Anand", role: "Founder · Northbeam Agency" },
     cta: { heading: "Build your agency on AIBizConnect OS", sub: "Launch white-label client brands and let AI work every one. Live the same day." },
   },
 };

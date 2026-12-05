@@ -11,12 +11,13 @@ import { getPublicPricing } from "@/lib/marketing/pricing";
  * Public marketing home for aibizconnect.app — a faithful build of the Claude Design "Home"
  * (design-handoffs/home/), on the shared AIBizConnect OS chrome. Copy + band treatment match the
  * design 1:1: hero + dashboard mock · AI concierge chat card · industries · why · navy modules band ·
- * testimonials · pricing teaser · how-it-works · CTA.
+ * pricing teaser · how-it-works · CTA.
  */
 export const metadata: Metadata = {
   title: "AIBizConnect OS — run your entire business with AI",
   description:
-    "AIBizConnect OS builds your site, fills your CRM, books your calendar, and markets for you — so you can spend your time selling, not juggling software. 14-day free trial, no credit card.",
+    "AIBizConnect OS builds your site, fills your CRM, books your calendar and markets for you. Try it free for 14 days, no credit card.",
+  alternates: { canonical: "/" },
   openGraph: {
     title: "AIBizConnect OS — run your entire business with AI",
     description: "One platform — website, CRM, funnels, calendar, marketing, and a 24/7 AI concierge. Live the same day.",
@@ -38,12 +39,6 @@ const MODULES = [
   { icon: "⚙️", title: "Automations", body: "Triggers and sequences that nurture, remind, and follow up on autopilot." },
   { icon: "🚪", title: "Consumer Portal", body: "A branded client portal for bookings, documents, payments, and messages." },
 ];
-const TESTIMONIALS = [
-  { initials: "MR", quote: "I replaced my website host, CRM, and email tool with AIBizConnect — and my AI books showings while I sleep.", name: "Marcus Reyes", role: "Realtor · Austin, TX" },
-  { initials: "DW", quote: "Setup took an afternoon. The concierge qualifies leads better than the VA I was paying $2k a month for.", name: "Dana Whitfield", role: "Insurance Agent · Tampa" },
-  { initials: "PA", quote: "We run six client brands from one login. White-label sub-accounts are a game changer for our agency.", name: "Priya Anand", role: "Founder · Northbeam Agency" },
-];
-const LOGOS = ["Eastside Realty", "Hale Advisory", "Summit Mortgage", "Olive & Ember", "Northbeam"];
 const STEPS = [
   { n: "1", title: "Sign up free", body: "Create your account in seconds — no credit card, no setup call required." },
   { n: "2", title: "AI builds your OS", body: "Answer a few questions and AI generates your site, CRM, funnels, and automations." },
@@ -138,30 +133,6 @@ export default async function MarketingHome() {
                 <p style={{ marginTop: 8, fontSize: v("--text-sm"), color: v("--blue-200"), lineHeight: 1.6 }}>{m.body}</p>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* TESTIMONIALS */}
-      <section style={{ background: v("--surface-page") }}>
-        <div className={`${CONTAINER}`} style={{ paddingTop: 88, paddingBottom: 80 }}>
-          <SectionHead eyebrow="Loved by 4,000+ businesses" title="Owners who got their time back" />
-          <div className="grid gap-6 md:grid-cols-3" style={{ marginTop: 48 }}>
-            {TESTIMONIALS.map((t) => (
-              <div key={t.name} style={card}>
-                <p style={{ fontSize: v("--text-md"), color: v("--text-strong"), lineHeight: 1.6 }}>&ldquo;{t.quote}&rdquo;</p>
-                <div className="flex items-center gap-3" style={{ marginTop: 20 }}>
-                  <span style={{ display: "grid", placeItems: "center", width: 42, height: 42, borderRadius: 999, background: v("--gradient-brand"), color: v("--white"), fontWeight: 700, fontSize: v("--text-sm") }}>{t.initials}</span>
-                  <span>
-                    <span style={{ display: "block", fontWeight: 600, color: v("--text-heading"), fontSize: v("--text-sm") }}>{t.name}</span>
-                    <span style={{ display: "block", color: v("--text-muted"), fontSize: v("--text-xs") }}>{t.role}</span>
-                  </span>
-                </div>
-              </div>
-            ))}
-          </div>
-          <div className="flex flex-wrap items-center justify-center gap-x-10 gap-y-3" style={{ marginTop: 56, opacity: 0.7 }}>
-            {LOGOS.map((l) => <span key={l} style={{ fontFamily: v("--font-display"), fontWeight: 600, fontSize: v("--text-lg"), color: v("--gray-500") }}>{l}</span>)}
           </div>
         </div>
       </section>

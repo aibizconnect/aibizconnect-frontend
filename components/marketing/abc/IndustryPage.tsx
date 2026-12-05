@@ -5,7 +5,7 @@ import { AbcPage, CtaBand, SectionHead, Eyebrow, Check, CONTAINER, v, btnPrimary
 /**
  * Reusable industry/solution page (one shape across all verticals), built from the Claude Design
  * "Real Estate" exemplar (design-handoffs/realestate/): hero + vertical mock · stat bar · feature
- * cards · navy AI-concierge · how-it-works · testimonial · CTA. Each vertical supplies its data.
+ * cards · navy AI-concierge · how-it-works · CTA. Each vertical supplies its data.
  */
 export interface IndustryData {
   eyebrow: string; h1: string; sub: string; secondaryCta: { label: string; href: string }; trust: string;
@@ -15,7 +15,6 @@ export interface IndustryData {
   conciergeEyebrow: string; conciergeTitle: string; conciergeSub: string; conciergeChecks: string[];
   concierge: { name: string; sub: string; status: string; msgs: { from: "bot" | "user"; t: string }[]; confirm: string };
   stepsTitle: string; steps: { n: string; title: string; body: string }[];
-  testimonial: { quote: string; initials: string; name: string; role: string };
   cta: { heading: string; sub: string };
 }
 
@@ -146,22 +145,6 @@ export default function IndustryPage({ d }: { d: IndustryData }) {
                 <p style={{ marginTop: 8, fontSize: v("--text-sm"), color: v("--text-body"), lineHeight: 1.6 }}>{s.body}</p>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* TESTIMONIAL */}
-      <section style={{ background: v("--surface-page") }}>
-        <div className={`${CONTAINER}`} style={{ paddingTop: 72, paddingBottom: 72 }}>
-          <div style={{ ...card, maxWidth: 760, margin: "0 auto", textAlign: "center", padding: 36 }}>
-            <p style={{ fontSize: v("--text-xl"), color: v("--text-strong"), lineHeight: 1.5 }}>&ldquo;{d.testimonial.quote}&rdquo;</p>
-            <div className="flex items-center justify-center gap-3" style={{ marginTop: 22 }}>
-              <span style={{ display: "grid", placeItems: "center", width: 44, height: 44, borderRadius: 999, background: v("--gradient-brand"), color: v("--white"), fontWeight: 700, fontSize: v("--text-sm") }}>{d.testimonial.initials}</span>
-              <span style={{ textAlign: "left" }}>
-                <span style={{ display: "block", fontWeight: 600, color: v("--text-heading"), fontSize: v("--text-sm") }}>{d.testimonial.name}</span>
-                <span style={{ display: "block", color: v("--text-muted"), fontSize: v("--text-xs") }}>{d.testimonial.role}</span>
-              </span>
-            </div>
           </div>
         </div>
       </section>

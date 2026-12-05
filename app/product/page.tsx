@@ -41,7 +41,6 @@ const STEPS = [
   { n: "2", title: "AI builds your OS", body: "Answer a few questions and AI generates your site, CRM, funnels, and automations." },
   { n: "3", title: "Publish & grow", body: "Go live the same day and let your AI fill the pipeline while you focus on selling." },
 ];
-const LOGOS = ["Eastside Realty", "Hale Advisory", "Summit Mortgage", "Olive & Ember", "Northbeam"];
 const FLOW = [
   { t: "New lead captured", tag: "Trigger", c: "--blue-500" },
   { t: "Send welcome email", tag: "Immediately", c: "--gray-500" },
@@ -242,16 +241,6 @@ export default function PlatformPage() {
                 <p style={{ marginTop: 8, fontSize: v("--text-sm"), color: v("--text-body"), lineHeight: 1.6 }}>{s.body}</p>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* LOGOS */}
-      <section style={{ background: v("--surface-page") }}>
-        <div className={`${CONTAINER}`} style={{ paddingTop: 56, paddingBottom: 56, textAlign: "center" }}>
-          <div className="eyebrow" style={{ color: v("--text-muted") }}>Trusted by 4,000+ businesses</div>
-          <div className="flex flex-wrap items-center justify-center gap-x-10 gap-y-3" style={{ marginTop: 24, opacity: 0.7 }}>
-            {LOGOS.map((l) => <span key={l} style={{ fontFamily: v("--font-display"), fontWeight: 600, fontSize: v("--text-lg"), color: v("--gray-500") }}>{l}</span>)}
           </div>
         </div>
       </section>
